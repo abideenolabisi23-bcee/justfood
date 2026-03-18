@@ -1,0 +1,19 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.section1{
+    background-color: #FFECCC;
+    /* height: 50dvh; */
+}
+
+.section4{
+    background-color: #A27D52;
+}
+
+.section5{
+    background-color: #F1E7E7;
+}
